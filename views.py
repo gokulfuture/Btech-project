@@ -121,7 +121,7 @@ def capture(request):
 def fetch_nearest_places(latitude, longitude):
     print(latitude)
     print(longitude)
-    api_key = 'AIzaSyCjGZMcRaqX3WFFTX9fTCjfnrgRrVAsg3A'
+    api_key ="Your_Google_Maps_API_Key"
       
     police_url = f'https://maps.googleapis.com/maps/api/place/nearbysearch/json?location={latitude},{longitude}&radius=1000000&type=police&key={api_key}'
 
